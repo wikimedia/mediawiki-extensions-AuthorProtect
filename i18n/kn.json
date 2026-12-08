@@ -1,12 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
+			"Srf123",
 			"VASANTH S.N."
 		]
 	},
 	"authorprotect": "ಲೇಖಕರಲ್ಲದವರಿಂದ ಪುಟವನ್ನು ರಕ್ಷಿಸಿ",
 	"authorprotect-desc": "ಪುಟದ ಲೇಖಕರಿಗೆ ಲೇಖಕರಲ್ಲದವರಿಂದ ಪುಟವನ್ನು ರಕ್ಷಿಸಲು ಅನುವು ಮಾಡುತ್ತದೆ",
-	"authorprotect-notauthor": "ನೀವು ಈ ಪುಟದ ಲೇಖಕರಲ್ಲ.",
+	"authorprotect-notauthor": "{{GENDER:$1|ನೀನು|ನೀವು}} ಈ ಪುಟದ ಕರ್ತೃ ಅಲ್ಲ.",
 	"authorprotect-confirm": "ರಕ್ಷಣೆಯ ಮಟ್ಟವನ್ನು ಬದಲಾಯಿಸಿ",
 	"authorprotect-edit": "ಸಂಪಾದನೆಯನ್ನು ಲೇಖಕರಿಗಷ್ಟೇ ಸೀಮಿತಗೊಳಿಸಿ",
 	"authorprotect-move": "ಲೇಖಕರಿಗ ವರ್ಗಾವಣೆಯನ್ನು ನಿರ್ಬಂಧಿಸಿ",
