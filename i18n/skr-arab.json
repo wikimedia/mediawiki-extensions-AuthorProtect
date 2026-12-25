@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"authorprotect": "غیر مصنفاں توں صفحہ محفوظ کرو",
+	"authorprotect-desc": "صفحے دے مصنف کوں ٻیاں ورتن آلیاں توں اینکوں محفوظ کرݨ دی اجازت ݙیندی ہے",
+	"authorprotect-notauthor": "{{GENDER:$1|تساں}} ایں صفحے دے {{GENDER:$1|مصنف}} کائنی۔",
+	"authorprotect-confirm": "تحفظ درجے بدلو",
+	"authorprotect-edit": "سودھݨا مصنفاں تئیں محدود کرو",
+	"authorprotect-move": "منتقل کرݨا مصنفاں تئیں محدود کرو",
+	"authorprotect-intro": "ایہ فارم ورت تے ایہ صفحہ غیر مصنفاں توں بند کرو۔",
+	"authorprotect-success": "تحفظ لڳ ڳیا!",
+	"protect-level-author": "غیر مصنفاں توں تحفظ کرو",
+	"restriction-level-author": "مصنف محفوظ",
+	"action-authorprotect": "غیر مصنفاں توں محفوظ کرو",
+	"right-authorprotect": "لکھاری آلے صفحے محفوظ کرو",
+	"action-author": "مصنف محفوظ صفحے سودھو",
+	"right-author": "لکھاری نال محفوظ صفحاں دی ترمیم کرو"
+}
